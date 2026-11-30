@@ -1,39 +1,39 @@
 {
   "mexico": {
     "status": "unchanged",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
   },
   "japan": {
     "status": "unchanged",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
   },
   "portugal": {
     "status": "unchanged",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
   },
   "italy": {
     "status": "unchanged",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
   },
   "argentina": {
     "status": "unchanged",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
   },
   "thailand": {
     "status": "unchanged",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
   },
   "egypt": {
     "status": "unchanged",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
   },
   "new-zealand": {
     "status": "unchanged",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
   },
   "united-states": {
     "status": "unchanged",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
   },
   "vietnam": {
     "status": "review_required",
@@ -43,23 +43,23 @@
   },
   "colombia": {
     "status": "unchanged",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
   },
   "morocco": {
     "status": "unchanged",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
   },
   "spain": {
     "status": "unchanged",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
   },
   "greece": {
     "status": "unchanged",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
   },
   "costa-rica": {
     "status": "unchanged",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
   },
   "indonesia": {
     "status": "review_required",
@@ -69,50 +69,52 @@
   },
   "france": {
     "status": "unchanged",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
   },
   "united-kingdom": {
     "status": "unchanged",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
   },
   "turkey": {
     "status": "unchanged",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
   },
   "peru": {
     "status": "unchanged",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
   },
   "brazil": {
     "status": "unchanged",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
   },
   "south-africa": {
     "status": "unchanged",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
   },
   "south-korea": {
-    "status": "unchanged",
-    "checkedAt": "2026-11-23"
+    "status": "review_required",
+    "sourceUrl": "https://travel.gc.ca/destinations/south-korea#entryexit",
+    "candidateHash": "107475e535752790ca11f0727ba2177bc277f1c5bf91412193322f0dc2c41fcf",
+    "candidateText": "Entry and exit requirements\nSome countries have imposed measures in response to the Ebola disease outbreak. These can include restrictions on entry and health screening measures for travellers having recently visited an affected country. If you are suspected of having symptoms, you may be subject to isolation, quarantine and/or travel restrictions. Contact the authorities of the country you are travelling to for more details.\nThe authorities of a country or territory decide who can enter or exit through its borders. The Government of Canada cannot intervene on your behalf if you do not meet your destination’s entry or exit requirements.\nWe have obtained the information on this page from local authorities. It can, however, change at any time.\nVerify this information with the Foreign Representatives in Canada.\nPassport\nEntry requirements vary depending on the type of passport you're travelling with.\nBefore you travel, check with your transportation company about passport requirements. Its rules on passport validity may be more stringent than the country's entry rules.\nRegular Canadian passport\nYour passport must be valid beyond the date of expected departure from South Korea.\nPassport for official travel\nDifferent entry rules may apply.\nOfficial travel\nPassport with “X” gender identifier\nWhile the Government of Canada issues passports with an “X” gender identifier, it cannot guarantee your entry or transit through other countries. You might face entry restrictions in countries that do not recognize the “X” gender identifier. Before you leave, verify this information with the closest foreign representative for your destination.\nYou should also be aware that current systems used by some countries and travel companies may not recognize the “X” gender identifier. You may still be asked to provide your sex/gender information as either male or female when travelling.\nOther travel documents\nDifferent entry rules may apply when travelling with a temporary passport or an emergency travel document. Before you leave, verify this information with the closest foreign representative for your destination.\nUseful links\nTravel and your sexual orientation, gender identity, gender expression and sex characteristics\nForeign Representatives in Canada\nCanadian passports and other travel documents\nVisas\nTourist visa: not required for stays of up to 180 days*\nBusiness visa: not required for stays of up to 180 days*\nStudent visa: required (must be obtained outside South Korea)\nWork visa: required (must be obtained outside South Korea)\n*Canadians are exempt from the Korea Electronic Travel Authority (K-ETA) requirement until December 31, 2027.\nYou can't change your visa status once you're in South Korea as a tourist.\nIf you wish to extend the length of your visa, contact the Korea Immigration Service as soon as possible to apply for an extension. Authorities strictly enforce immigration laws and regulations.\nSince regulations can change, contact the Korea Immigration Service if you have questions related to visas.\nUseful links\nKorea Electronic Travel Authority (K-ETA) – Korea Immigration Service\nMore information about visas – Korea Immigration Service\nE-arrival cards\nAll travellers to Korea are required to submit an entry declaration form.\nThis may be done either:\nonline, up to 3 days prior to your arrival\non paper upon your arrival\nOnline scams related to the e‑Arrival card are occurring. This service is free of charge. Do not use any website that charges fees for arrival cards.\ne-Arrival card website – Ministry of Justice, Republic of Korea\nBiometrics\nForeigners must register their biometrics (fingerprints and facial scan) at their port of entry. Children younger than 17 years and diplomats are exempt from this screening.\nScreening measures\nWhen you arrive from a country designated as a \"Quarantine Inspection Required Area,\" you are subject to symptom-based health screening measures. The Korea Immigration Service will assess your body temperature upon arrival. If you exhibit symptoms associated with infectious diseases, you must submit a health questionnaire in either electronic (Q-CODE) or paper format. Korean authorities may test you for other infectious diseases such as cholera and Zika virus. If you show flu-like symptoms or test positive for an infectious disease, authorities may quarantine you for medical observation.\nYou can register for a Q-CODE up to 7 days before arrival.\nQ-CODE – Korea Disease Control and Prevention Agency\nChildren and travel\nLearn about travelling with children.\nYellow fever\nLearn about potential entry requirements related to yellow fever (vaccines section).\nBack to top"
   },
   "australia": {
     "status": "unchanged",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
   },
   "laos": {
     "status": "unchanged",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
   },
   "philippines": {
     "status": "unchanged",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
   },
   "malaysia": {
     "status": "unchanged",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
   },
   "brunei": {
     "status": "unchanged",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
   }
 }
